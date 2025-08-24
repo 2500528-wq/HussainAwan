@@ -1,0 +1,42 @@
+/* Base */
+body { background:#f8f9fb; }
+.hero {
+  min-height: 56vh;
+  background: url('images/wallpaper.jpg') center/cover no-repeat fixed;
+}
+.hero .overlay {
+  position:absolute; inset:0; background: linear-gradient(90deg, rgba(0,0,0,.55), rgba(0,0,0,.25));
+}
+.card img { object-fit: cover; height: 180px; }
+.card { border: 0; border-radius: 14px; overflow: hidden; }
+.card .btn { border-radius: 10px; }
+.accordion-button { font-weight: 600; }
+.subject-card { transition: transform .2s ease, box-shadow .2s ease; }
+.subject-card:hover { transform: translateY(-4px); box-shadow: 0 8px 26px rgba(16,24,40,.08); }
+
+/* Contact cards */
+.contact-card { border: 0; border-radius: 14px; }
+.contact-icon { font-size: 32px; }
+
+/* Floating WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  width: 62px;
+  height: 62px;
+  background: #25D366;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
+  z-index: 1050;
+}
+.whatsapp-float img { width: 34px; height: 34px; }
+
+/* Search highlight (optional) */
+.subject-card.match { outline: 3px solid #198754; }
+.subject-card.hide { display: none !important; }
+
+/* Navbar tweaks */
+.navbar .form-control { min-width: 240px; }

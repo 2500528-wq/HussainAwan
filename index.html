@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Assignment, Project, Thesis & FYP Help</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar with Logo + Global Search -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="images/logo.png" alt="Logo" width="38" height="38" class="rounded">
+        <span class="fw-bold">Academic Help</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tutor">Mathematics Tutor</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <form class="d-flex ms-lg-3 mt-2 mt-lg-0" role="search" onsubmit="return false;">
+          <input id="globalSearch" class="form-control" type="search" placeholder="Search subjects…" aria-label="Search">
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="hero" class="hero position-relative text-white">
+    <div class="overlay"></div>
+    <div class="container py-5 position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <h1 class="display-5 fw-bold">Get Expert Help in Assignments, Projects, Thesis & FYP</h1>
+          <p class="lead mb-4">Mathematics and other subjects — 100% plagiarism-free, on time, and confidential.</p>
+          <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20my%20assignment/project/thesis/FYP." target="_blank" class="btn btn-success btn-lg">
+            Get Help on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services / Subjects -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Services & Subjects</h2>
+        <p class="text-muted">Click a section to explore detailed subjects. Use the search bar above to filter instantly.</p>
+      </div>
+
+      <div class="accordion" id="servicesAccordion">
+        <!-- Assignments -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="assignmentsHeading">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#assignmentsCollapse" aria-expanded="true" aria-controls="assignmentsCollapse">
+              Assignments
+            </button>
+          </h2>
+          <div id="assignmentsCollapse" class="accordion-collapse collapse show" aria-labelledby="assignmentsHeading" data-bs-parent="#servicesAccordion">
+            <div class="accordion-body">
+              <div class="row g-4">
+                <!-- Mathematics -->
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="mathematics linear algebra calculus probability statistics geometry ode pde graph theory">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/math.jpg" data-online="https://images.unsplash.com/photo-1523246191819-22f2a87f1f66?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Mathematics">
+                    <div class="card-body">
+                      <h5 class="card-title">Mathematics</h5>
+                      <p class="card-text small">Linear Algebra, Calculus, Probability &amp; Statistics, Differential Geometry, ODEs, PDEs, Graph Theory.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Mathematics%20assignments." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- English Literature -->
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="english literature poetry novels essays linguistics">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/literature.jpg" data-online="https://images.unsplash.com/photo-1519682337058-a94d519337bc?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="English Literature">
+                    <div class="card-body">
+                      <h5 class="card-title">English Literature</h5>
+                      <p class="card-text small">Poetry, Novels, Essays, Criticism, Literary Analysis, Research Writing.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20English%20Literature%20assignments." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Health Sciences -->
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="health sciences medicine anatomy physiology nursing pharmacy public health">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/health.jpg" data-online="https://images.unsplash.com/photo-1584983708781-ec9d2454b3b4?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Health Sciences">
+                    <div class="card-body">
+                      <h5 class="card-title">Health Sciences</h5>
+                      <p class="card-text small">Anatomy, Physiology, Nursing, Pharmacy, Public Health foundations.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Health%20Sciences%20assignments." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Psychology -->
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="psychology developmental cognitive counseling research methods">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/psychology.jpg" data-online="https://images.unsplash.com/photo-1537884944318-390069bb8665?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Psychology">
+                    <div class="card-body">
+                      <h5 class="card-title">Psychology</h5>
+                      <p class="card-text small">Developmental, Cognitive, Counseling, Experimental &amp; Research Methods.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Psychology%20assignments." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Science -->
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="science physics chemistry biology lab reports">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/science.jpg" data-online="https://images.unsplash.com/photo-1559757175-08fda9f4f78d?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Science">
+                    <div class="card-body">
+                      <h5 class="card-title">Science</h5>
+                      <p class="card-text small">Physics, Chemistry, Biology — problem sets, lab reports, conceptual help.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Science%20assignments." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <!-- Engineering Basics -->
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="engineering electrical civil mechanical software robotics">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/engineering.jpg" data-online="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Engineering">
+                    <div class="card-body">
+                      <h5 class="card-title">Engineering</h5>
+                      <p class="card-text small">Electrical, Civil, Mechanical, Software — calculations, reports &amp; designs.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Engineering%20assignments." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="projectsHeading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#projectsCollapse" aria-expanded="false" aria-controls="projectsCollapse">
+              Projects
+            </button>
+          </h2>
+          <div id="projectsCollapse" class="accordion-collapse collapse" aria-labelledby="projectsHeading" data-bs-parent="#servicesAccordion">
+            <div class="accordion-body">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="computer science web apps machine learning databases data science">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/engineering.jpg" data-online="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Computer Science">
+                    <div class="card-body">
+                      <h5 class="card-title">Computer Science</h5>
+                      <p class="card-text small">Web Apps, Databases, Data Science, Machine Learning projects.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Computer%20Science%20projects." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="engineering projects mechanical electrical civil robotics iot">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/engineering.jpg" data-online="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Engineering Projects">
+                    <div class="card-body">
+                      <h5 class="card-title">Engineering Projects</h5>
+                      <p class="card-text small">Mechanical, Electrical, Civil, Robotics, IoT — design &amp; documentation.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Engineering%20projects." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="psychology surveys case studies data analysis">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/psychology.jpg" data-online="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Psychology Projects">
+                    <div class="card-body">
+                      <h5 class="card-title">Psychology Projects</h5>
+                      <p class="card-text small">Surveys, Case Studies, Data Analysis and reporting.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20Psychology%20projects." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Thesis -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="thesisHeading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#thesisCollapse" aria-expanded="false" aria-controls="thesisCollapse">
+              Thesis
+            </button>
+          </h2>
+          <div id="thesisCollapse" class="accordion-collapse collapse" aria-labelledby="thesisHeading" data-bs-parent="#servicesAccordion">
+            <div class="accordion-body">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="mathematics research optimization geometry probability modeling">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/math.jpg" data-online="https://images.unsplash.com/photo-1509223197845-458d87318791?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Math Thesis">
+                    <div class="card-body">
+                      <h5 class="card-title">Mathematics Thesis</h5>
+                      <p class="card-text small">Optimization, Geometry, Applied Probability, Modeling &amp; Simulation.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20a%20Mathematics%20thesis." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="health sciences thesis clinical studies public health biostatistics">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/health.jpg" data-online="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Health Thesis">
+                    <div class="card-body">
+                      <h5 class="card-title">Health Sciences Thesis</h5>
+                      <p class="card-text small">Clinical Studies, Public Health, Biostatistics, Evidence synthesis.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20a%20Health%20Sciences%20thesis." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="english literature thesis thematic analysis comparative literature linguistics">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/literature.jpg" data-online="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Literature Thesis">
+                    <div class="card-body">
+                      <h5 class="card-title">English Literature Thesis</h5>
+                      <p class="card-text small">Thematic Analysis, Comparative Studies, Critical Discourse &amp; Linguistics.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20an%20English%20Literature%20thesis." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FYP -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="fypHeading">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fypCollapse" aria-expanded="false" aria-controls="fypCollapse">
+              Final Year Project (FYP)
+            </button>
+          </h2>
+          <div id="fypCollapse" class="accordion-collapse collapse" aria-labelledby="fypHeading" data-bs-parent="#servicesAccordion">
+            <div class="accordion-body">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="mathematics fyp modeling computational simulation">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/math.jpg" data-online="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Math FYP">
+                    <div class="card-body">
+                      <h5 class="card-title">Mathematics FYP</h5>
+                      <p class="card-text small">Applied Modeling, Computational Simulations, Optimization projects.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20a%20Mathematics%20FYP." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="cs it fyp ai iot robotics embedded systems">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/engineering.jpg" data-online="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="CS & Engineering FYP">
+                    <div class="card-body">
+                      <h5 class="card-title">CS & Engineering FYP</h5>
+                      <p class="card-text small">AI, IoT, Robotics, Embedded Systems, Web &amp; Mobile Apps.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20a%20CS/Engineering%20FYP." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-4 subject-card" data-tags="health sciences fyp medical research data analysis">
+                  <div class="card h-100 shadow-sm">
+                    <img src="images/health.jpg" data-online="https://images.unsplash.com/photo-1584983238537-3f8f26f1eca7?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Health FYP">
+                    <div class="card-body">
+                      <h5 class="card-title">Health Sciences FYP</h5>
+                      <p class="card-text small">Clinical/Medical research topics, data collection &amp; analysis.</p>
+                      <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20a%20Health%20Sciences%20FYP." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> <!-- /accordion -->
+    </div>
+  </section>
+
+  <!-- Mathematics Tutor -->
+  <section id="tutor" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Mathematics Tutor</h2>
+        <p class="text-muted">Matric, Intermediate, O/A Levels, and University Mathematics.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 subject-card" data-tags="matric algebra geometry trigonometry basics">
+          <div class="card h-100 shadow-sm">
+            <img src="images/tutor.jpg" data-online="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Matric Maths">
+            <div class="card-body">
+              <h5 class="card-title">Matric (Grade 9–10)</h5>
+              <p class="card-text small">Algebra, Geometry, Trigonometry, Word problems with step-by-step guidance.</p>
+              <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20a%20Mathematics%20Tutor%20for%20Matric%20level." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 subject-card" data-tags="intermediate hssc calculus analytic geometry">
+          <div class="card h-100 shadow-sm">
+            <img src="images/tutor.jpg" data-online="https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Intermediate Maths">
+            <div class="card-body">
+              <h5 class="card-title">Intermediate (HSSC)</h5>
+              <p class="card-text small">Pre-Calculus, Calculus, Analytic Geometry, Practice exams and tips.</p>
+              <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20a%20Mathematics%20Tutor%20for%20Intermediate%20level." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 subject-card" data-tags="o level a level pure maths mechanics statistics">
+          <div class="card h-100 shadow-sm">
+            <img src="images/tutor.jpg" data-online="https://images.unsplash.com/photo-1460518451285-97b6aa326961?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="O/A Level Maths">
+            <div class="card-body">
+              <h5 class="card-title">O/A Levels</h5>
+              <p class="card-text small">Pure Mathematics, Mechanics, Statistics, Past papers and exam prep.</p>
+              <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20a%20Mathematics%20Tutor%20for%20O/A%20Levels." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 subject-card" data-tags="university linear algebra calculus probability statistics differential equations pde ode graph theory geometry">
+          <div class="card h-100 shadow-sm">
+            <img src="images/math.jpg" data-online="https://images.unsplash.com/photo-1532094349884-543bc11b234d?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="University Maths">
+            <div class="card-body">
+              <h5 class="card-title">University Math Subjects</h5>
+              <p class="card-text small">Linear Algebra, Calculus, Probability &amp; Statistics, ODEs, PDEs, Graph Theory, Geometry.</p>
+              <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20a%20Mathematics%20Tutor%20for%20University%20subjects." target="_blank" class="btn btn-success w-100">Get Help on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact (Modern Card Style) -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Contact Us</h2>
+        <p class="text-muted">We respond quickly — reach out for a quote or timeline.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card contact-card h-100 shadow-sm">
+            <div class="card-body text-center">
+              <div class="contact-icon mb-3">📧</div>
+              <h5 class="card-title">Email</h5>
+              <a href="mailto:hussainahmed1296@gmail.com" class="stretched-link text-decoration-none">hussainahmed1296@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card contact-card h-100 shadow-sm">
+            <div class="card-body text-center">
+              <div class="contact-icon mb-3">💬</div>
+              <h5 class="card-title">WhatsApp</h5>
+              <a href="https://wa.me/923455614728?text=Hello,%20I%20want%20to%20discuss%20my%20assignment/project/thesis/FYP." target="_blank" class="stretched-link text-decoration-none">+92 345 5614728</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card contact-card h-100 shadow-sm">
+            <div class="card-body text-center">
+              <div class="contact-icon mb-3">🌐</div>
+              <h5 class="card-title">Social</h5>
+              <p class="mb-0 small text-muted">Add your Facebook / LinkedIn later.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 bg-dark text-white text-center">
+    <div class="container small">
+      &copy; 2025 Assignment Help — All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/923455614728?text=Hello,%20I%20need%20help%20with%20assignments/projects/thesis/FYP." class="whatsapp-float" target="_blank">
+    <img src="images/whatsapp.png" alt="WhatsApp">
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
